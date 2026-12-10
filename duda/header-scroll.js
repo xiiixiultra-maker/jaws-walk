@@ -106,6 +106,94 @@
     }
   }
 
+  // "Before & After" in the top menu (Dr. Wagner, Dec 10, 2026), linking to the home gallery (#jrr).
+  // Duda's own menu only takes full URLs, so the item is a copy of the "Experience" item, placed before it,
+  // in the header menu and in the phone drawer. On the home page it scrolls there and closes the drawer.
+  var RESULTS_LABEL = 'Before & After';
+  var RESULTS_HASH = '#jrr';
+
+  function navLabel(a) {
+    var span = a && a.querySelector('.nav-item-text');
+    return ((span && span.getAttribute('data-link-text')) || (a && a.textContent) || '').trim();
+  }
+
+  function samePath(a, b) {
+    return a.replace(/\/+$/, '') === b.replace(/\/+$/, '');
+  }
+
+  function headerBottom() {
+    var h = document.getElementById('flex-header');
+    if (!h) return 0;
+    var r = h.getBoundingClientRect();
+    return r.bottom > 0 ? r.bottom : 0;
+  }
+
+  function goToResults(e) {
+    var t = document.getElementById(RESULTS_HASH.slice(1));
+    var a = e.currentTarget;
+    if (!t || !a || !samePath(a.pathname || '', location.pathname)) return;
+    e.preventDefault();
+    var drawer = document.getElementById('hamburger-drawer');
+    var close = drawer && drawer.querySelector('button.hamburgerButton');
+    var open = document.querySelector('button.hamburgerButton[aria-expanded="true"]');
+    if (close && open) close.click();
+    var moved = false;
+    var stop = function () { moved = true; };
+    window.setTimeout(function () {
+      window.addEventListener('wheel', stop, { passive: true, once: true });
+      window.addEventListener('touchstart', stop, { passive: true, once: true });
+    }, 50);
+    var go = function () {
+      if (moved) return;
+      var y = t.getBoundingClientRect().top + (window.scrollY || window.pageYOffset || 0) - headerBottom() - 16;
+      window.scrollTo(0, Math.max(0, Math.round(y)));
+    };
+    window.setTimeout(go, close && open ? 320 : 0);
+    window.setTimeout(go, 900);
+    window.setTimeout(go, 1600);
+    if (history.replaceState) history.replaceState(null, '', location.pathname + location.search + RESULTS_HASH);
+  }
+
+  function injectResultsNav() {
+    var navs = document.querySelectorAll('nav.unifiednav');
+    for (var i = 0; i < navs.length; i++) {
+      var nav = navs[i];
+      if (nav.closest && nav.closest('#flex-footer, .dmFooterContainer')) continue;
+      if (nav.querySelector('.jh-nav-results')) continue;
+      var tops = nav.querySelectorAll('li.unifiednav__item-wrap[data-depth="0"]');
+      var home = null, exp = null;
+      for (var j = 0; j < tops.length; j++) {
+        var link = tops[j].querySelector('a.unifiednav__item');
+        var label = navLabel(link);
+        if (/^home$/i.test(label)) home = link;
+        else if (/^experience$/i.test(label)) exp = tops[j];
+      }
+      if (!home || !exp || !exp.parentNode) continue;
+
+      var li = exp.cloneNode(true);
+      li.classList.add('jh-nav-results');
+      var sub = li.querySelector('ul');
+      if (sub) sub.parentNode.removeChild(sub);
+      var a = li.querySelector('a.unifiednav__item');
+      a.className = a.className.replace(/\bdmNavItemSelected\b|\bdmUDNavigationItem_\S+/g, '').replace(/\s+/g, ' ');
+      a.removeAttribute('aria-current');
+      a.removeAttribute('raw_url');
+      if (a.getAttribute('data-auto') === 'selected-page') a.removeAttribute('data-auto');
+      a.setAttribute('href', (home.getAttribute('href') || '/').split('#')[0] + RESULTS_HASH);
+      var span = a.querySelector('.nav-item-text');
+      if (span) {
+        span.setAttribute('data-link-text', RESULTS_LABEL);
+        var icon = span.querySelector('.icon');
+        span.textContent = RESULTS_LABEL;
+        if (icon) span.appendChild(icon);
+      } else {
+        a.textContent = RESULTS_LABEL;
+      }
+      a.addEventListener('click', goToResults);
+      exp.parentNode.insertBefore(li, exp);
+    }
+  }
+
   function upgradeFooter() {
     var footer = document.getElementById('flex-footer') || document.querySelector('footer#flex-footer, .dmFooterContainer');
     if (!footer) return;
@@ -191,6 +279,7 @@
   function runEnhancements() {
     injectWowStyles();
     updateHeaderScroll();
+    injectResultsNav();
     injectDrawerCta();
     upgradeFooter();
     enhanceSubpageArch();
@@ -206,6 +295,7 @@
       pending = true;
       window.setTimeout(function () {
         pending = false;
+        injectResultsNav();
         injectDrawerCta();
         upgradeFooter();
       }, 60);
@@ -240,6 +330,13 @@
       '#jaws-home#jaws-home.jh-js .jh-kicker.jh-r.is-in::before,#jaws-home#jaws-home.jh-js .jh-r.is-in .jh-kicker::before{transform:scaleX(1);}\n' +
       '#jaws-page#jaws-page.jp-js .jp-no::after{transform:scaleX(0);transform-origin:0 50%;transition:transform 1s cubic-bezier(.2,.7,.2,1);}\n' +
       '#jaws-page#jaws-page.jp-js .jp-sec.jp-in .jp-no::after,#jaws-page#jaws-page.jp-js .jp-no.jp-in::after{transform:scaleX(1);}\n' +
+      '/* Top menu on one line with 5 items (Before & After added Dec 10): item padding shrinks with the window below 1400px */\n' +
+      '@media (min-width:1025px) and (max-width:1399px){\n' +
+      '  #dm #flex-header nav.unifiednav .unifiednav__container > .unifiednav__item-wrap > a.unifiednav__item{padding-left:clamp(6px,calc(4.8vw - 47px),20px)!important;padding-right:clamp(6px,calc(4.8vw - 47px),20px)!important;}\n' +
+      '}\n' +
+      '@media (min-width:1025px) and (max-width:1149px){\n' +
+      '  #dm #flex-header nav.unifiednav .unifiednav__container > .unifiednav__item-wrap > a.unifiednav__item,#dm #flex-header nav.unifiednav .unifiednav__container > .unifiednav__item-wrap > a.unifiednav__item .nav-item-text{font-size:14px!important;}\n' +
+      '}\n' +
       '/* Contextual Champagne-Gold Studio Cursor (desktop fine pointer only) */\n' +
       '@media (hover:hover) and (pointer:fine){\n' +
       '  #jh-cursor{position:fixed;left:0;top:0;z-index:2147483500;pointer-events:none;opacity:0;\n' +
@@ -461,6 +558,7 @@
       if (e.target && e.target.closest && e.target.closest('button.hamburgerButton')) {
         window.setTimeout(injectDrawerCta, 40);
         window.setTimeout(injectDrawerCta, 180);
+        window.setTimeout(injectResultsNav, 40);
       }
     }, { passive: true });
   }
