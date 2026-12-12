@@ -601,3 +601,6 @@
     transition:none !important;
   }
 }
+
+/* the closed phone drawer sits just off the right edge (Dec 11): keep its drop shadow off the page until it opens */
+#dmRoot:not(.layout-drawer_open) #dm #hamburger-drawer{box-shadow:none !important}
