@@ -1,0 +1,479 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,11,400..900;1,11,400..900&amp;display=swap"><style>@font-face{font-family:"Apfel Grotezk";src:url("https://xiiixiultra-maker.github.io/jaws-walk/fonts/ApfelGrotezk-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Apfel Grotezk";src:url("https://xiiixiultra-maker.github.io/jaws-walk/fonts/ApfelGrotezk-Mittel.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:"Apfel Grotezk";src:url("https://xiiixiultra-maker.github.io/jaws-walk/fonts/ApfelGrotezk-Fett.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}#jaws-page#jaws-page#jaws-page{--wall:#F7F6F3;--mist:#ECEBE7;--paper:#FBFAF7;--ink:#2A2827;--night:#1B1A19;--soft:#5B5752;--teak:#8A6141;--teak-dk:#5E412C;--teak-lt:#C9A07A;--brass:#A9853F;--gold:#D9B68C;--velvet:#1F5A48;--cream:#F4EFE7;--mute:#ABA498;--line:rgba(42,40,39,.12);--rim:linear-gradient(135deg,#FFF3D1,#A9853F 30%,#F0D79C 60%,#7A5A26 85%,#E7C987);--serif:"Bodoni Moda","Bodoni MT",Didot,"Bodoni 72",Georgia,serif;--sans:"Apfel Grotezk","Gill Sans MT","Gill Sans",system-ui,sans-serif;--top:82px;--ease:cubic-bezier(.2,.7,.2,1);--gut:clamp(20px,5vw,56px);display:block;position:relative;background:var(--wall);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-align:left;overflow-x:clip}@media (min-width:768px){#jaws-page#jaws-page#jaws-page{--top:94px}}@media (min-width:1025px){#jaws-page#jaws-page#jaws-page{--top:101px}}#jaws-page#jaws-page#jaws-page *,#jaws-page#jaws-page#jaws-page *::before,#jaws-page#jaws-page#jaws-page *::after{box-sizing:border-box}#jaws-page#jaws-page#jaws-page :is(h1,h2,h3,p,ol,ul,li,figure,figcaption,table,dl,dt,dd){margin:0;padding:0}#jaws-page#jaws-page#jaws-page :is(h1,h2,h3){color:inherit;text-align:inherit;text-transform:none;text-shadow:none;letter-spacing:normal}#jaws-page#jaws-page#jaws-page :is(ol,ul){list-style:none}#jaws-page#jaws-page#jaws-page a{color:inherit}#jaws-page#jaws-page#jaws-page [id]{scroll-margin-top:calc(var(--top) + 28px)}#jaws-page#jaws-page#jaws-page .jp-wrap{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:0 var(--gut)}#jaws-page#jaws-page#jaws-page .jp-dark{position:relative;background:var(--night);color:var(--cream);isolation:isolate}#jaws-page#jaws-page#jaws-page .jp-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}#jaws-page#jaws-page#jaws-page sup{font-size:.42em;line-height:0;vertical-align:.95em;margin-left:.04em;font-style:normal}#jaws-page#jaws-page#jaws-page .jp-hero-text{min-width:0}#jaws-page#jaws-page#jaws-page .jp-gold{font-style:italic;font-variation-settings:"opsz" 28;background:linear-gradient(105deg,#5E4218 0%,#73531D 22%,#8C6726 38%,#6B4C1D 54%,#8C6726 72%,#5E4218 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding:0 .08em 0 0;animation:jpSheen 9s ease-in-out infinite alternate}#jaws-page#jaws-page#jaws-page .jp-dark .jp-gold{background-image:linear-gradient(105deg,#B89143 0%,#E7C987 20%,#FFF3D1 34%,#C29A4D 50%,#F0D79C 70%,#B89143 100%)}@keyframes jpSheen{from{background-position:100% 50%}to{background-position:0% 50%}}#jaws-page#jaws-page#jaws-page .jp-btn{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;padding:20px 32px;border-radius:999px;font:500 16px/1 var(--sans);color:var(--ink);text-decoration:none;text-align:center;background:linear-gradient(180deg,rgba(240,215,156,.62),rgba(201,160,90,.42));-webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%);box-shadow:inset 0 8px 14px -8px rgba(255,246,222,.6),0 14px 34px rgba(169,133,63,.22);transform:translate3d(var(--bx,0px),var(--by,0px),0);transition:transform .32s var(--ease),box-shadow .42s var(--ease),background .42s var(--ease)}#jaws-page#jaws-page#jaws-page .jp-btn::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;padding:1.25px;background:var(--rim);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}#jaws-page#jaws-page#jaws-page .jp-btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,240,210,.45),transparent);transform:skewX(-20deg);transition:left .9s var(--ease)}#jaws-page#jaws-page#jaws-page .jp-btn:hover{transform:translate3d(var(--bx,0px),calc(var(--by,0px) - 2px),0);box-shadow:inset 0 8px 14px -8px rgba(255,236,190,.55),0 22px 48px rgba(217,182,140,.36)}#jaws-page#jaws-page#jaws-page .jp-btn:active{transform:translate3d(var(--bx,0px),var(--by,0px),0) scale(.985);transition-duration:.15s}#jaws-page#jaws-page#jaws-page .jp-btn:hover::after{left:130%}#jaws-page#jaws-page#jaws-page .jp-btn:focus-visible,#jaws-page#jaws-page#jaws-page a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}#jaws-page#jaws-page#jaws-page .jp-dark .jp-btn{color:#FFF6DE;background:linear-gradient(180deg,rgba(240,215,156,.24),rgba(169,133,63,.08));box-shadow:inset 0 8px 14px -8px rgba(255,236,190,.35),0 14px 34px rgba(169,133,63,.22)}#jaws-page#jaws-page#jaws-page .jp-dark .jp-btn:hover{background:linear-gradient(180deg,rgba(240,215,156,.34),rgba(169,133,63,.16))}#jaws-page#jaws-page#jaws-page .jp-link{font:500 15px/1.4 var(--sans);text-decoration:none;color:var(--teak);border-bottom:1px solid rgba(138,97,65,.35);padding-bottom:3px;transition:color .3s,border-color .3s}#jaws-page#jaws-page#jaws-page .jp-dark .jp-link{color:var(--gold);border-bottom-color:rgba(217,182,140,.35)}#jaws-page#jaws-page#jaws-page .jp-link:hover{color:var(--brass);border-bottom-color:currentColor}#jaws-page#jaws-page#jaws-page .jp-dark .jp-link:hover{color:#F0D79C}#jaws-page#jaws-page#jaws-page .jp-hero{overflow:hidden;padding:clamp(28px,4vw,52px) 0 clamp(80px,9vw,140px)}#jaws-page#jaws-page#jaws-page .jp-hero::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(48% 70% at 80% 44%,rgba(201,160,122,.22),transparent 70%),radial-gradient(42% 55% at 4% 102%,rgba(31,90,72,.22),transparent 72%)}#jaws-page#jaws-page#jaws-page .jp-hero .jp-wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(40px,6vw,104px);align-items:center}#jaws-page#jaws-page#jaws-page .jp-crumbs{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font:400 13px/1.4 var(--sans);color:var(--mute)}#jaws-page#jaws-page#jaws-page .jp-crumbs a{text-decoration:none;color:var(--mute);transition:color .3s}#jaws-page#jaws-page#jaws-page .jp-crumbs a:hover{color:var(--gold)}#jaws-page#jaws-page#jaws-page .jp-crumbs i{font-style:normal;opacity:.45}#jaws-page#jaws-page#jaws-page .jp-crumbs b{font-weight:400;color:var(--cream);opacity:.75}#jaws-page#jaws-page#jaws-page .jp-kicker{display:flex;align-items:center;gap:16px;margin:0 0 28px;font:italic 500 clamp(17px,1.4vw,20px)/1.3 var(--serif);color:var(--teak-lt)}#jaws-page#jaws-page#jaws-page .jp-kicker::before{content:"";flex:0 0 44px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}#jaws-page#jaws-page#jaws-page .jp-h1{font:500 var(--h1,clamp(46px,6.1vw,98px))/.99 var(--serif);font-variation-settings:"opsz" 40;letter-spacing:-.022em;color:#F7F2E9;text-wrap:balance}#jaws-page#jaws-page#jaws-page .jp-sub{max-width:41ch;margin:30px 0 0;font:400 clamp(18px,1.45vw,21px)/1.62 var(--sans);color:rgba(244,239,231,.84);text-wrap:pretty}#jaws-page#jaws-page#jaws-page .jp-by{display:flex;flex-wrap:wrap;gap:4px 14px;margin:26px 0 0;font:400 13.5px/1.5 var(--sans);color:var(--mute)}#jaws-page#jaws-page#jaws-page .jp-by span+span::before{content:"";display:inline-block;width:4px;height:4px;margin:0 14px 2px 0;border-radius:50%;background:var(--teak-lt);opacity:.7;vertical-align:middle}#jaws-page#jaws-page#jaws-page .jp-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin:38px 0 0}#jaws-page#jaws-page#jaws-page .jp-fly{margin:24px 0 0;font:italic 400 16.5px/1.5 var(--serif);color:var(--teak-lt)}#jaws-page#jaws-page#jaws-page .jp-art{position:relative;justify-self:center;width:min(100%,450px);margin:14px}#jaws-page#jaws-page#jaws-page .jp-art::before{content:"";position:absolute;inset:-15px;border:1px solid rgba(217,182,140,.30);border-radius:999px 999px 32px 32px;pointer-events:none}#jaws-page#jaws-page#jaws-page .jp-art::after{content:"";position:absolute;inset:-9px;z-index:0;pointer-events:none;border-radius:999px 999px 26px 26px;padding:1px;background:linear-gradient(155deg,rgba(255,243,209,.36),rgba(217,182,140,.08) 52%,rgba(169,133,63,.28));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}#jaws-page#jaws-page#jaws-page .jp-arch{position:relative;z-index:1;aspect-ratio:3/4;border-radius:999px 999px 20px 20px;overflow:hidden;isolation:isolate;background:#2A2827;box-shadow:0 46px 90px -20px rgba(0,0,0,.6)}#jaws-page#jaws-page#jaws-page .jp-arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%);transform:scale(1.07);transition:transform 2.6s var(--ease)}#jaws-page#jaws-page#jaws-page.jp-ready .jp-arch img{transform:none}#jaws-page#jaws-page#jaws-page .jp-arch::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(27,26,25,0) 52%,rgba(27,26,25,.5))}#jaws-page#jaws-page#jaws-page .jp-arch::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:inherit;padding:1.5px;background:var(--rim);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}#jaws-page#jaws-page#jaws-page .jp-portrait .jp-arch{background:#0E0D0C}#jaws-page#jaws-page#jaws-page .jp-seal{position:absolute;left:-40px;bottom:54px;z-index:3;width:118px;height:118px;border-radius:50%;background:rgba(27,26,25,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 18px 40px rgba(0,0,0,.45)}#jaws-page#jaws-page#jaws-page .jp-seal::before{content:"";position:absolute;inset:0;border-radius:50%;padding:1.25px;background:var(--rim);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}#jaws-page#jaws-page#jaws-page .jp-seal svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;animation:jpSpin 48s linear infinite}#jaws-page#jaws-page#jaws-page .jp-seal text{font:italic 500 10.4px var(--serif);fill:#E7C987;letter-spacing:.06em}#jaws-page#jaws-page#jaws-page .jp-seal b{position:absolute;inset:0;display:grid;place-items:center;font:500 26px/1 var(--serif);color:#F0D79C}@keyframes jpSpin{to{transform:rotate(360deg)}}#jaws-page#jaws-page#jaws-page .jp-body{padding:clamp(80px,10vw,150px) 0 clamp(88px,10vw,150px);background:var(--wall)}#jaws-page#jaws-page#jaws-page .jp-body .jp-wrap{display:grid;grid-template-columns:236px minmax(0,1fr);gap:clamp(40px,7vw,120px);align-items:start}#jaws-page#jaws-page#jaws-page .jp-rail{position:sticky;top:calc(var(--top) + 36px)}#jaws-page#jaws-page#jaws-page .jp-rail-t{margin:0 0 14px;font:italic 500 16px/1.3 var(--serif);color:var(--teak)}#jaws-page#jaws-page#jaws-page .jp-toc li{border-top:1px solid var(--line)}#jaws-page#jaws-page#jaws-page .jp-toc li:last-child{border-bottom:1px solid var(--line)}#jaws-page#jaws-page#jaws-page .jp-toc a{display:flex;gap:12px;padding:12px 0;font:400 14px/1.4 var(--sans);color:var(--soft);text-decoration:none;transition:color .3s}#jaws-page#jaws-page#jaws-page .jp-toc a b{flex:0 0 22px;font:italic 500 13px/1.45 var(--serif);color:#7A5636}#jaws-page#jaws-page#jaws-page .jp-toc a:hover,#jaws-page#jaws-page#jaws-page .jp-toc a.on{color:var(--ink)}#jaws-page#jaws-page#jaws-page .jp-toc a.on b{color:var(--teak-dk)}#jaws-page#jaws-page#jaws-page .jp-card{margin:28px 0 0;padding:24px 22px;border-radius:22px;background:var(--paper);border:1px solid rgba(169,133,63,.24);box-shadow:0 24px 50px -36px rgba(42,40,39,.45)}#jaws-page#jaws-page#jaws-page .jp-card p{margin:0 0 16px;font:italic 500 19px/1.3 var(--serif);color:var(--ink)}#jaws-page#jaws-page#jaws-page .jp-card .jp-btn{width:100%;padding:15px 18px;font-size:14px}#jaws-page#jaws-page#jaws-page .jp-card .jp-link{display:table;margin:14px auto 0;font-size:14px}#jaws-page#jaws-page#jaws-page .jp-copy{min-width:0;max-width:740px}#jaws-page#jaws-page#jaws-page .jp-lede{margin:0 0 clamp(56px,7vw,96px)}#jaws-page#jaws-page#jaws-page .jp-copy .jp-lede p{font:400 clamp(21px,1.8vw,26px)/1.55 var(--serif);color:var(--ink);max-width:36ch;text-wrap:pretty}#jaws-page#jaws-page#jaws-page .jp-copy .jp-lede p+p{margin-top:20px}#jaws-page#jaws-page#jaws-page .jp-sec+.jp-sec{margin-top:clamp(72px,8.5vw,120px)}#jaws-page#jaws-page#jaws-page .jp-no{display:flex;align-items:center;gap:14px;margin:0 0 18px;font:italic 500 15px/1 var(--serif);color:var(--teak)}#jaws-page#jaws-page#jaws-page .jp-no::after{content:"";flex:0 0 56px;height:1px;background:linear-gradient(90deg,rgba(138,97,65,.5),transparent)}#jaws-page#jaws-page#jaws-page .jp-h2{font:500 clamp(34px,3.7vw,56px)/1.05 var(--serif);font-variation-settings:"opsz" 30;letter-spacing:-.016em;color:var(--ink);text-wrap:balance}#jaws-page#jaws-page#jaws-page .jp-copy p{margin:20px 0 0;font:400 18px/1.75 var(--sans);color:#3E3A36;max-width:64ch;text-wrap:pretty}#jaws-page#jaws-page#jaws-page .jp-h2+p{margin-top:28px}#jaws-page#jaws-page#jaws-page .jp-h3{margin:48px 0 0;font:italic 500 clamp(23px,2.1vw,30px)/1.22 var(--serif);color:var(--teak-dk)}#jaws-page#jaws-page#jaws-page .jp-h3+p,#jaws-page#jaws-page#jaws-page .jp-h3+.jp-bul{margin-top:18px}#jaws-page#jaws-page#jaws-page .jp-bul{margin:32px 0 0;border-top:1px solid var(--line)}#jaws-page#jaws-page#jaws-page .jp-bul li{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.6fr);gap:8px 34px;padding:22px 0;border-bottom:1px solid var(--line)}#jaws-page#jaws-page#jaws-page .jp-bul b{position:relative;padding-left:24px;font:italic 500 20px/1.38 var(--serif);color:var(--ink)}#jaws-page#jaws-page#jaws-page .jp-bul b::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;transform:rotate(45deg);background:linear-gradient(135deg,#F0D79C,#A9853F)}#jaws-page#jaws-page#jaws-page .jp-bul span{font:400 16.5px/1.7 var(--sans);color:var(--soft)}#jaws-page#jaws-page#jaws-page .jp-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:36px 0 0}#jaws-page#jaws-page#jaws-page .jp-list li{position:relative;display:flex;flex-direction:column;padding:28px 26px 26px;border-radius:22px;background:var(--paper);border:1px solid rgba(42,40,39,.08);box-shadow:0 24px 46px -34px rgba(42,40,39,.4);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}#jaws-page#jaws-page#jaws-page .jp-list li:hover{transform:translateY(-3px);box-shadow:0 30px 56px -34px rgba(42,40,39,.5)}#jaws-page#jaws-page#jaws-page .jp-list .jp-n{font:400 46px/1 var(--serif);font-variation-settings:"opsz" 28;background:linear-gradient(120deg,#5E4218,#8C6726 50%,#6B4C1D);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}#jaws-page#jaws-page#jaws-page .jp-list h3{margin:16px 0 0;font:500 23px/1.22 var(--serif);color:var(--ink)}#jaws-page#jaws-page#jaws-page .jp-list p{margin:12px 0 0;font-size:15.5px;line-height:1.65;color:var(--soft)}#jaws-page#jaws-page#jaws-page .jp-list .jp-link{align-self:flex-start;margin-top:auto;padding-top:18px;border-bottom:0;font-size:14px}#jaws-page#jaws-page#jaws-page .jp-list .jp-link span{border-bottom:1px solid rgba(138,97,65,.35);padding-bottom:2px}#jaws-page#jaws-page#jaws-page .jp-cmp{margin:38px 0 0}#jaws-page#jaws-page#jaws-page .jp-cmp table{width:100%;border-collapse:separate;border-spacing:0;font:400 15.5px/1.55 var(--sans)}#jaws-page#jaws-page#jaws-page .jp-cmp :is(th,td){padding:17px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}#jaws-page#jaws-page#jaws-page .jp-cmp thead th{font:italic 500 18px/1.3 var(--serif);color:var(--soft);border-bottom:1px solid rgba(42,40,39,.24)}#jaws-page#jaws-page#jaws-page .jp-cmp thead th.jp-ours{color:var(--ink)}#jaws-page#jaws-page#jaws-page .jp-cmp tbody th{width:25%;font:500 14.5px/1.5 var(--sans);color:var(--ink)}#jaws-page#jaws-page#jaws-page .jp-cmp td{color:var(--soft)}#jaws-page#jaws-page#jaws-page .jp-cmp .jp-ours{background:rgba(217,182,140,.15);color:var(--ink)}#jaws-page#jaws-page#jaws-page .jp-cmp thead .jp-ours{border-radius:18px 18px 0 0}#jaws-page#jaws-page#jaws-page .jp-cmp tbody tr:last-child .jp-ours{border-radius:0 0 18px 18px}#jaws-page#jaws-page#jaws-page .jp-cmp tbody tr:last-child :is(th,td){border-bottom:0}#jaws-page#jaws-page#jaws-page .jp-cmp figcaption{margin:18px 0 0;max-width:70ch;font:italic 400 14.5px/1.6 var(--serif);color:var(--soft)}#jaws-page#jaws-page#jaws-page .jp-close{overflow:hidden;padding:clamp(100px,12vw,180px) 0 clamp(56px,6vw,88px)}#jaws-page#jaws-page#jaws-page .jp-close::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:var(--sign) 72% 50%/cover no-repeat;opacity:.34;-webkit-mask:linear-gradient(90deg,transparent 18%,#000 72%);mask:linear-gradient(90deg,transparent 18%,#000 72%)}#jaws-page#jaws-page#jaws-page .jp-close::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(50% 60% at 18% 30%,rgba(201,160,122,.14),transparent 70%)}#jaws-page#jaws-page#jaws-page .jp-close-h{max-width:16ch;font:400 clamp(44px,6.2vw,100px)/.99 var(--serif);font-variation-settings:"opsz" 48;letter-spacing:-.03em;color:#F7F2E9;text-wrap:balance}#jaws-page#jaws-page#jaws-page .jp-close-q{max-width:24ch;font:italic 400 clamp(32px,4.2vw,62px)/1.14 var(--serif);font-variation-settings:"opsz" 36;color:#F7F2E9;text-wrap:balance}#jaws-page#jaws-page#jaws-page .jp-close-q.jp-long{max-width:30ch;font-size:clamp(28px,2.9vw,44px);line-height:1.2}#jaws-page#jaws-page#jaws-page .jp-close-p{max-width:54ch;margin:30px 0 0;font:400 18px/1.72 var(--sans);color:rgba(244,239,231,.82);text-wrap:pretty}#jaws-page#jaws-page#jaws-page .jp-close-p+.jp-close-p{margin-top:18px}#jaws-page#jaws-page#jaws-page .jp-close .jp-ctas{margin-top:44px}#jaws-page#jaws-page#jaws-page .jp-fin{display:inline-flex;align-items:flex-start;gap:12px;max-width:62ch;margin:44px 0 0;padding:15px 22px;border-radius:22px;border:1px solid rgba(217,182,140,.3);background:rgba(244,239,231,.04);font:400 15px/1.5 var(--sans);color:var(--cream)}#jaws-page#jaws-page#jaws-page .jp-fin::before{content:"";flex:0 0 8px;height:8px;margin-top:.5em;transform:rotate(45deg);background:linear-gradient(135deg,#F0D79C,#A9853F)}#jaws-page#jaws-page#jaws-page .jp-fine{max-width:80ch;margin:22px 0 0;font:400 13px/1.62 var(--sans);color:var(--mute)}#jaws-page#jaws-page#jaws-page .jp-more{margin:clamp(64px,8vw,104px) 0 0;padding-top:30px;border-top:1px solid rgba(244,239,231,.12)}#jaws-page#jaws-page#jaws-page .jp-more-t{margin:0 0 16px;font:italic 500 16px/1.3 var(--serif);color:var(--teak-lt)}#jaws-page#jaws-page#jaws-page .jp-more ul{display:flex;flex-wrap:wrap;gap:10px}#jaws-page#jaws-page#jaws-page .jp-more a{display:inline-block;padding:11px 17px;border-radius:999px;border:1px solid rgba(244,239,231,.16);font:400 14px/1 var(--sans);color:var(--cream);text-decoration:none;transition:border-color .3s,color .3s,background .3s}#jaws-page#jaws-page#jaws-page .jp-more a:hover{border-color:rgba(217,182,140,.6);color:#F0D79C;background:rgba(217,182,140,.06)}#jaws-page#jaws-page#jaws-page.jp-js .jp-r{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0ms)}#jaws-page#jaws-page#jaws-page.jp-js .jp-r.jp-in{opacity:1;transform:none}@media (max-width:1100px){#jaws-page#jaws-page#jaws-page .jp-body .jp-wrap{grid-template-columns:200px minmax(0,1fr);gap:48px}}@media (max-width:899px){#jaws-page#jaws-page#jaws-page .jp-hero{padding-bottom:84px}#jaws-page#jaws-page#jaws-page .jp-hero .jp-wrap{grid-template-columns:1fr;gap:28px}#jaws-page#jaws-page#jaws-page .jp-crumbs{margin-bottom:6px}#jaws-page#jaws-page#jaws-page .jp-art{width:min(74%,340px);margin:34px auto 0}#jaws-page#jaws-page#jaws-page .jp-seal{left:-30px;bottom:34px;width:96px;height:96px}#jaws-page#jaws-page#jaws-page .jp-seal text{font-size:10.4px}#jaws-page#jaws-page#jaws-page .jp-seal b{font-size:22px}#jaws-page#jaws-page#jaws-page .jp-body .jp-wrap{grid-template-columns:1fr}#jaws-page#jaws-page#jaws-page .jp-rail{display:none}}@media (max-width:700px){#jaws-page#jaws-page#jaws-page .jp-ctas{gap:18px 22px}#jaws-page#jaws-page#jaws-page .jp-by{flex-direction:column}#jaws-page#jaws-page#jaws-page .jp-by span+span::before{display:none}#jaws-page#jaws-page#jaws-page .jp-ctas .jp-btn{width:100%}#jaws-page#jaws-page#jaws-page .jp-copy p{font-size:17px}#jaws-page#jaws-page#jaws-page .jp-bul li{grid-template-columns:1fr;padding:20px 0}#jaws-page#jaws-page#jaws-page .jp-list{grid-template-columns:1fr}#jaws-page#jaws-page#jaws-page .jp-cmp :is(table,thead,tbody,tr,th,td){display:block;width:auto}#jaws-page#jaws-page#jaws-page .jp-cmp thead{display:none}#jaws-page#jaws-page#jaws-page .jp-cmp tbody tr{margin:0 0 14px;border-radius:20px;background:var(--paper);border:1px solid rgba(42,40,39,.08);overflow:hidden}#jaws-page#jaws-page#jaws-page .jp-cmp tbody th{width:auto;padding:18px 18px 8px;border:0;font:italic 500 19px/1.3 var(--serif)}#jaws-page#jaws-page#jaws-page .jp-cmp td{padding:10px 18px;border:0}#jaws-page#jaws-page#jaws-page .jp-cmp td:last-child{padding-bottom:18px}#jaws-page#jaws-page#jaws-page .jp-cmp td::before{content:attr(data-h);display:block;margin:0 0 3px;font:500 12px/1.4 var(--sans);color:var(--teak)}#jaws-page#jaws-page#jaws-page .jp-cmp tbody tr:last-child .jp-ours,#jaws-page#jaws-page#jaws-page .jp-cmp .jp-ours{border-radius:0}#jaws-page#jaws-page#jaws-page .jp-fin{border-radius:18px}}@media (prefers-reduced-motion:reduce){#jaws-page#jaws-page#jaws-page .jp-r{opacity:1!important;transform:none!important;transition:none!important}#jaws-page#jaws-page#jaws-page .jp-gold,#jaws-page#jaws-page#jaws-page .jp-seal svg{animation:none}#jaws-page#jaws-page#jaws-page .jp-arch img{transform:none;transition:none}#jaws-page#jaws-page#jaws-page .jp-btn,#jaws-page#jaws-page#jaws-page .jp-btn:hover{transform:none!important;transition:none!important}}@media print{#jaws-page#jaws-page#jaws-page .jp-r,#jaws-page#jaws-page#jaws-page.jp-js .jp-r{opacity:1!important;transform:none!important;transition:none!important}#jaws-page#jaws-page#jaws-page .jp-rail,#jp-dock#jp-dock{display:none!important}}#jp-dock#jp-dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:2147483000;display:flex;gap:10px;padding:8px;border-radius:999px;background:rgba(27,26,25,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 20px 50px rgba(0,0,0,.35);transform:translateY(150%);transition:transform .5s cubic-bezier(.2,.7,.2,1);font:500 15px/1 "Apfel Grotezk","Gill Sans MT","Gill Sans",system-ui,sans-serif}#jp-dock#jp-dock.on{transform:none}#jp-dock#jp-dock a{display:flex;align-items:center;justify-content:center;text-decoration:none}#jp-dock#jp-dock .jp-dock-book{position:relative;isolation:isolate;flex:1;padding:16px 18px;border-radius:999px;color:#FFF6DE;background:linear-gradient(180deg,rgba(240,215,156,.26),rgba(169,133,63,.10));box-shadow:inset 0 8px 14px -8px rgba(255,236,190,.35)}#jp-dock#jp-dock .jp-dock-book::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;padding:1.25px;background:linear-gradient(135deg,#FFF3D1,#A9853F 30%,#F0D79C 60%,#7A5A26 85%,#E7C987);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}#jp-dock#jp-dock .jp-dock-call{flex:0 0 52px;border-radius:999px;border:1px solid rgba(243,226,188,.35);color:#D9B68C}#jp-dock#jp-dock svg{width:20px;height:20px}@media (min-width:900px){#jp-dock#jp-dock{display:none}}#jaws-page#jaws-page#jaws-page .jp-arch.jp-gl{background:radial-gradient(120% 80% at 50% 36%,#2B2724 0%,#1C1A18 58%,#151413 100%)}#jaws-page#jaws-page#jaws-page .jp-arch.jp-gl::before{background:linear-gradient(180deg,rgba(21,20,19,0) 74%,rgba(21,20,19,.55))}#jaws-page#jaws-page#jaws-page .jp-gl-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(231,201,135,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(231,201,135,.075) 1px,transparent 1px);background-size:30px 30px;background-position:50% 44%}#jaws-page#jaws-page#jaws-page .jp-gl-canvas{position:absolute;inset:0;z-index:1;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}#jaws-page#jaws-page#jaws-page .jp-gl-canvas.is-drag{cursor:grabbing}#jaws-page#jaws-page#jaws-page .jp-gl-tag{position:absolute;left:0;top:0;z-index:3;display:flex;align-items:center;gap:7px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .5s;font:italic 500 14px/1.15 var(--serif);color:#F3E2BC;text-shadow:0 1px 10px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.9)}#jaws-page#jaws-page#jaws-page .jp-gl-tag.is-on{opacity:1}#jaws-page#jaws-page#jaws-page .jp-gl-tag.is-r{flex-direction:row-reverse}#jaws-page#jaws-page#jaws-page .jp-gl-tag.is-r i{background:linear-gradient(90deg,rgba(255,243,209,.95),rgba(231,201,135,.35))}#jaws-page#jaws-page#jaws-page .jp-gl-tag i{flex:0 0 18px;height:1px;background:linear-gradient(270deg,rgba(255,243,209,.95),rgba(231,201,135,.35))}#jaws-page#jaws-page#jaws-page .jp-gl-key{position:absolute;z-index:3;right:9%;bottom:6.5%;display:flex;align-items:center;gap:7px;font:500 12px/1 var(--sans);letter-spacing:.01em;color:#CDBFA6}#jaws-page#jaws-page#jaws-page .jp-gl-key i{display:block;width:20px;height:0;border-top:1.4px dashed rgba(231,201,135,.8)}#jaws-page#jaws-page#jaws-page .jp-copy .jp-flylink{margin-top:26px}@media (prefers-reduced-motion:reduce){#jaws-page#jaws-page#jaws-page .jp-gl-canvas{cursor:default}}</style>
+<div id="jaws-page" class="jp" data-page="fly-in">
+<section class="jp-hero jp-dark" aria-labelledby="jp-h1"><div class="jp-wrap"><nav class="jp-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><i>/</i><a href="/experience">The experience</a><i>/</i><b>Flying in</b></nav><div class="jp-hero-text"><p class="jp-kicker jp-r"><span>Miami, Florida | JAWS Podiatry</span></p><h1 id="jp-h1" class="jp-h1 jp-r" style="--d:90ms;--h1:clamp(46px,6.1vw,98px)">VIP Global <em class="jp-gold">Flying Concierge</em></h1><p class="jp-sub jp-r" style="--d:180ms">Every single patient is a VIP. We are with you every step of the way.</p><p class="jp-by jp-r" style="--d:260ms"><span>Dr. Abraham Wagner, DPM, podiatric physician</span><span>In-office surgical suite</span><span>Miami, Florida</span></p><div class="jp-ctas jp-r" style="--d:360ms"><a class="jp-btn" href="/booking"><span>Schedule your virtual fly-in <span style="white-space:nowrap">pre-screening</span></span></a><a class="jp-link" href="tel:+19549227333">Or call (954) 922-7333</a></div><p class="jp-fly jp-r" style="--d:440ms">Informational pre-screening. Your exam and surgery take place in our Miami suite.</p></div><div class="jp-art jp-r" style="--d:200ms"><div class="jp-arch jp-gl"><div class="jp-gl-grid" aria-hidden="true"></div><canvas class="jp-gl-canvas" aria-hidden="true"></canvas><span class="jp-gl-tag" aria-hidden="true"><span>Miami</span><i></i></span><span class="jp-gl-key"><i></i>Illustrative flight paths</span></div><div class="jp-seal" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="jp-ring" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#jp-ring" textLength="272" lengthAdjust="spacing">JAWS Podiatry &middot; Miami, Florida &middot;</textPath></text></svg><b>J</b></div></div></div></section>
+<section class="jp-body"><div class="jp-wrap"><aside class="jp-rail" aria-label="On this page"><p class="jp-rail-t">On this page</p><ol class="jp-toc"><li><a href="#why-patients-fly"><b>01</b><span>Why patients fly to JAWS Podiatry</span></a></li><li><a href="#how-we-support-your-trip"><b>02</b><span>How our concierge program supports your trip</span></a></li><li><a href="#your-miami-itinerary"><b>03</b><span>Your 3 to 4 day Miami itinerary</span></a></li><li><a href="#common-questions"><b>04</b><span>Common questions from fly-in patients</span></a></li></ol><div class="jp-card"><p>Dr. Abraham Wagner, DPM</p><a class="jp-btn" href="/booking"><span>Schedule your <span style="white-space:nowrap">pre-screening</span></span></a><a class="jp-link" href="tel:+19549227333">Or call (954) 922-7333</a></div></aside><div class="jp-copy"><div class="jp-lede"><p class="jp-r">At JAWS Podiatry, VIP treatment is never an upgrade or an exclusive tier. Every single patient who walks through our doors is automatically part of our VIP Global Flying Concierge.</p><p class="jp-r">We understand how overwhelming it can feel to travel from another city, or even another country outside the United States, for surgery. From planning your dates to recovering away from home, flying in for a procedure comes with plenty of questions. That is why we surround every patient with white-glove support from day one. There should be no stress whatsoever, and the secret to making your trip feel effortless is open, continuous communication with our team. From your very first virtual conversation to the moment you board your flight home, you will never feel like you are navigating this alone.</p></div><section class="jp-sec" id="why-patients-fly"><p class="jp-no jp-r" aria-hidden="true">N&deg; 01</p><h2 class="jp-h2 jp-r">Why patients fly to JAWS Podiatry</h2><ul class="jp-bul"><li class="jp-r"><b>Every patient receives VIP care.</b><span>Full concierge guidance is included automatically for every out-of-town and international guest. No tiers.</span></li><li class="jp-r"><b>Constant communication.</b><span>Direct, responsive access to our team before you book, while you are in Miami, and throughout your recovery at home.</span></li><li class="jp-r"><b>3 to 4 day turnaround.</b><span>Most out-of-town patients arrive in Miami, undergo their procedure, and fly home within three to four days.</span></li><li class="jp-r"><b>Walk out the same day.</b><span>Performed under local anesthesia in our private in-office surgical suite. Our minimally invasive techniques use zero metal hardware, meaning immediate weight-bearing and no issues at airport security. Techniques vary by procedure.</span></li></ul></section><section class="jp-sec" id="how-we-support-your-trip"><p class="jp-no jp-r" aria-hidden="true">N&deg; 02</p><h2 class="jp-h2 jp-r">How our concierge program supports your trip</h2><ul class="jp-bul"><li class="jp-r"><b>Private virtual pre-screening with Dr. Wagner.</b><span>Before you book a single flight, meet with Dr. Abraham Wagner, DPM via video to review your photos, discuss your goals, and receive a customized proposal and transparent quote.</span></li><li class="jp-r"><b>Scheduling built around your travel.</b><span>Share the travel dates that work best for you, and we will align your pre-op visit, procedure, and post-op check around your arrival into Miami International Airport (MIA, 30 mins), Fort Lauderdale (FLL, 15 mins), or Miami-Opa Locka Executive Airport (OPF) for private aviation.</span></li><li class="jp-r"><b>Hotel recommendations tailored to your budget.</b><span>Whether you want an oceanfront resort or a comfortable, convenient stay close to our office, our team provides personalized hotel recommendations tailored to your budget and preferences, along with accessible room tips and local transportation guidance.</span></li><li class="jp-r"><b>In-flight readiness &amp; remote follow-up.</b><span>Before you head home, you receive personalized travel clearance, comfort instructions for your flight, and scheduled virtual check-ins with Dr. Wagner's team so your recovery stays on track from anywhere in the world.</span></li></ul></section><section class="jp-sec" id="your-miami-itinerary"><p class="jp-no jp-r" aria-hidden="true">N&deg; 03</p><h2 class="jp-h2 jp-r">Your 3 to 4 day Miami itinerary</h2><ol class="jp-list"><li class="jp-r" style="--d:0ms"><span class="jp-n">Day 1</span><h3>Arrive &amp; meet Dr. Wagner</h3><p>Land in Miami, settle into your hotel, and visit our office to meet personally with Dr. Wagner for your in-person pre-op consultation and imaging.</p></li><li class="jp-r" style="--d:90ms"><span class="jp-n">Day 2</span><h3>Procedure day</h3><p>Your minimally invasive procedure is performed under local anesthesia in our private in-office surgical suite. You walk out the very same afternoon in your protective shoe and return to your hotel to rest.</p></li><li class="jp-r" style="--d:0ms"><span class="jp-n">Days 3 to 4</span><h3>Post-op check &amp; fly home</h3><p>Return to our office for a quick bandage refresh and travel clearance with Dr. Wagner, then head to the airport for your flight home.</p></li></ol></section><section class="jp-sec" id="common-questions"><p class="jp-no jp-r" aria-hidden="true">N&deg; 04</p><h2 class="jp-h2 jp-r">Common questions from fly-in patients</h2><h3 class="jp-h3 jp-r">How soon after surgery can I fly home?</h3><p class="jp-r">Most patients are cleared to fly within 3 to 4 days of arriving in Miami (typically 24 to 72 hours after their procedure).</p><h3 class="jp-h3 jp-r">Will my feet set off airport security scanners?</h3><p class="jp-r">Our minimally invasive techniques use zero metal hardware: no pins, screws, or plates, so you can walk through TSA and international security without a second thought. Techniques vary by procedure, and Dr. Wagner will tell you what to expect for yours.</p><h3 class="jp-h3 jp-r">Should I travel with someone?</h3><p class="jp-r">We always recommend bringing a companion for added comfort and support. However, whether someone is required to accompany you depends on the specific type of surgery. Dr. Wagner and our team will let you know exactly what to expect during your consultation.</p></section></div></div></section>
+<section class="jp-close jp-dark" style="--sign:url('https://xiiixiultra-maker.github.io/jaws-walk/office/sign-dark.webp')"><div class="jp-wrap"><p class="jp-close-q jp-long jp-r">From your very first virtual conversation to the moment you board your flight home, you will never feel like you are navigating this alone.</p><div class="jp-ctas jp-r" style="--d:120ms"><a class="jp-btn" href="/booking"><span>Schedule your virtual fly-in <span style="white-space:nowrap">pre-screening</span></span></a><a class="jp-link" href="tel:+19549227333">Or call (954) 922-7333</a><a class="jp-link" href="/#jrr">See real results</a></div><p class="jp-fin jp-r">We do not take insurance. We do offer financing, through CareCredit and Cherry, subject to their approval.</p><p class="jp-fine">Virtual pre-screening is informational. Your exam and surgery take place in our Miami suite. Techniques vary by procedure. Every plan is personal. Your options, your recovery and your results are discussed at your consultation with Dr. Abraham Wagner, DPM. Every surgery has risks. Individual results vary.</p><nav class="jp-more" aria-label="Explore the procedures"><p class="jp-more-t">Explore the procedures</p><ul><li><a href="/experience">The experience</a></li><li><a href="/brachybalancing">Brachybalancing<sup>&trade;</sup></a></li><li><a href="/toe-shortening">Toe shortening</a></li><li><a href="/toe-lengthening">Toe lengthening</a></li><li><a href="/hammertoe-surgery">Hammertoe &amp; toe straightening</a></li><li><a href="/foot-feminization">Foot feminization</a></li><li><a href="/foot-and-toe-tuck">Foot &amp; toe tucks</a></li><li><a href="/foot-reduction">Foot reduction</a></li><li><a href="/bunion-surgery">Bunion surgery</a></li><li><a href="/tailors-bunion">Tailor's bunion</a></li><li><a href="/corn-removal">Corn removal</a></li><li><a href="/revision-surgery">Revision surgery</a></li><li><a href="/congenital-deformities">Congenital deformities</a></li><li><a href="/about-dr-wagner">About Dr. Wagner</a></li></ul></nav></div></section>
+<div id="jp-dock" class="jp-dock"><a class="jp-dock-book" href="/booking">Request a private consultation</a><a class="jp-dock-call" href="tel:+19549227333" aria-label="Call (954) 922-7333"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a></div>
+</div>
+<script>/* JAWS Podiatry v6: behavior for the procedure and practice pages (reveals, "On this page" rail, magnetic CTA drift, preview link rewriting, phone booking bar). */
+(function () {
+  var root = document.getElementById('jaws-page');
+  if (!root || root.getAttribute('data-ready')) return;
+  root.setAttribute('data-ready', '1');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // the site header pins over the page (sticky or fixed): measure where it ends, so the rail sits under it
+  function syncTop() {
+    var h = document.getElementById('flex-header') || document.querySelector('.dmHeaderContainer, #hcontainer');
+    if (!h) return;
+    var pinned = false;
+    for (var el = h; el && el !== document.body; el = el.parentElement) {
+      var pos = getComputedStyle(el).position;
+      if (pos === 'sticky' || pos === 'fixed') { pinned = true; break; }
+    }
+    var px = (pinned ? Math.max(0, Math.round(h.getBoundingClientRect().bottom)) : 0) + 'px';
+    if (root.style.getPropertyValue('--top') !== px) root.style.setProperty('--top', px);
+  }
+  syncTop();
+
+  // the arch photo settles in once the page has loaded
+  function ready() { root.classList.add('jp-ready'); }
+  if (document.readyState === 'complete') setTimeout(ready, 60); else window.addEventListener('load', ready);
+  setTimeout(ready, 2500);
+
+  // scroll reveals; if the observer never reports (hidden tab, old browser), show everything
+  var items = root.querySelectorAll('.jp-r');
+  if (!reduce && 'IntersectionObserver' in window && items.length) {
+    root.classList.add('jp-js');
+    var heard = false;
+    var io = new IntersectionObserver(function (entries) {
+      heard = true;
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('jp-in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -6% 0px' });
+    for (var i = 0; i < items.length; i++) io.observe(items[i]);
+    setTimeout(function () { if (!heard) root.classList.remove('jp-js'); }, 1500);
+  }
+
+  // "On this page": light up the part being read
+  var links = root.querySelectorAll('.jp-toc a');
+  if (links.length && 'IntersectionObserver' in window) {
+    var byId = {};
+    for (var k = 0; k < links.length; k++) byId[links[k].getAttribute('href').slice(1)] = links[k];
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        for (var m = 0; m < links.length; m++) links[m].classList.remove('on');
+        var a = byId[e.target.id];
+        if (a) a.classList.add('on');
+      });
+    }, { rootMargin: '-30% 0px -60% 0px' });
+    root.querySelectorAll('.jp-sec[id]').forEach(function (s) { spy.observe(s); });
+  }
+
+  // subtle 5px magnetic pointer drift on .jp-btn for fine hover pointers and non-reduced motion
+  var fineHover = !reduce && window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (fineHover) {
+    var bindMagnet = function (btn) {
+      btn.addEventListener('pointermove', function (e) {
+        if (e.pointerType && e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
+        var r = btn.getBoundingClientRect();
+        if (!r.width || !r.height) return;
+        var nx = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (r.width / 2)));
+        var ny = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height / 2)) / (r.height / 2)));
+        btn.style.setProperty('--bx', (nx * 5).toFixed(2) + 'px');
+        btn.style.setProperty('--by', (ny * 5).toFixed(2) + 'px');
+      });
+      var reset = function () {
+        btn.style.setProperty('--bx', '0px');
+        btn.style.setProperty('--by', '0px');
+      };
+      btn.addEventListener('pointerleave', reset);
+      btn.addEventListener('blur', reset);
+    };
+    var magBtns = root.querySelectorAll('.jp-btn');
+    for (var mIdx = 0; mIdx < magBtns.length; mIdx++) bindMagnet(magBtns[mIdx]);
+  }
+
+  // in the draft preview (/site/<id>/...?preview=true) the site's own links carry that prefix while preserving existing query params & hashes
+  var pre = location.pathname.match(/^\/site\/[^/]+/);
+  if (pre) {
+    var hasPreview = location.search.indexOf('preview=true') > -1;
+    var navLinks = root.querySelectorAll('a[href^="/"]');
+    for (var nIdx = 0; nIdx < navLinks.length; nIdx++) {
+      var a = navLinks[nIdx];
+      var h = a.getAttribute('href');
+      if (h.indexOf('/site/') === 0) continue;
+      var hashIdx = h.indexOf('#');
+      var hash = hashIdx > -1 ? h.slice(hashIdx) : '';
+      if (hashIdx > -1) h = h.slice(0, hashIdx);
+      var q = '';
+      if (hasPreview && h.indexOf('preview=true') === -1) {
+        var sep = h.indexOf('?') > -1 ? '&' : '?';
+        q = sep + 'preview=true';
+      }
+      a.setAttribute('href', pre[0] + h + q + hash);
+    }
+  }
+
+  // phone booking bar: deduplicate on document.body, hide over hero, .jp-close, or whenever any CTA button overlaps the bottom 30% of the viewport
+  var dock = root.querySelector('#jp-dock');
+  var hero = root.querySelector('.jp-hero');
+  var close = root.querySelector('.jp-close');
+  var ctaBtns = root.querySelectorAll('.jp-hero .jp-btn, .jp-copy .jp-btn, .jp-close .jp-btn');
+  if (dock) {
+    var existingDocks = document.querySelectorAll('#jp-dock');
+    for (var dIdx = 0; dIdx < existingDocks.length; dIdx++) {
+      if (existingDocks[dIdx] !== dock && existingDocks[dIdx].parentNode) {
+        existingDocks[dIdx].parentNode.removeChild(existingDocks[dIdx]);
+      }
+    }
+    document.body.appendChild(dock);
+    var tick = false;
+    var place = function () {
+      tick = false;
+      syncTop();
+      var vh = window.innerHeight || document.documentElement.clientHeight || 800;
+      var past = hero ? hero.getBoundingClientRect().bottom < 0 : true;
+      var atEnd = close ? close.getBoundingClientRect().top < vh * 0.75 : false;
+      var btnNearDock = false;
+      var bottomBandTop = vh * 0.70;
+      for (var bIdx = 0; bIdx < ctaBtns.length; bIdx++) {
+        var rect = ctaBtns[bIdx].getBoundingClientRect();
+        if (rect.height > 0 && rect.bottom > bottomBandTop && rect.top < vh) {
+          btnNearDock = true;
+          break;
+        }
+      }
+      dock.classList.toggle('on', past && !atEnd && !btnNearDock);
+    };
+    var ask = function () { if (!tick) { tick = true; requestAnimationFrame(place); } };
+    window.addEventListener('scroll', ask, { passive: true });
+    window.addEventListener('resize', ask);
+    window.addEventListener('load', ask);
+    place();
+  } else {
+    window.addEventListener('resize', syncTop);
+    window.addEventListener('scroll', syncTop, { passive: true });
+    window.addEventListener('load', syncTop);
+  }
+})();</script>
+<script>/* Fly-in page: the gold grid globe in the hero arch (flight paths flow into Miami). */
+(function () {
+  var root = document.getElementById('jaws-page');
+  if (!root) return;
+  var arch = root.querySelector('.jp-gl');
+  if (!arch || arch.getAttribute('data-globe') || !(window.Uint8Array && window.DataView && window.atob)) return;
+  arch.setAttribute('data-globe', '1');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var tag = arch.querySelector('.jp-gl-tag'), tagW = 0;
+/* gold grid globe: tools/fly_in/jaws-globe.js */
+function jawsGlobe(stage, cfg) {
+var canvas = stage.querySelector('canvas');
+if (!canvas || !canvas.getContext) return null;
+var ctx = canvas.getContext('2d');
+if (!ctx) return null;
+var D2R = Math.PI / 180, TAU = Math.PI * 2;
+var reduce = !!cfg.reduce;
+function vec(lat, lon) { var a = lat * D2R, o = lon * D2R, c = Math.cos(a); return [c * Math.sin(o), Math.sin(a), c * Math.cos(o)]; }
+function bytes(s) { var b = atob(s), n = b.length, u = new Uint8Array(n); for (var i = 0; i < n; i++) u[i] = b.charCodeAt(i); return u; }
+function smooth(x) { x = x < 0 ? 0 : x > 1 ? 1 : x; return x * x * (3 - 2 * x); }
+var coast = [];
+(function () {
+var u = bytes(cfg.coast), dv = new DataView(u.buffer), i = 0;
+while (i + 5 <= u.length) {
+var n = u[i], la = dv.getInt16(i + 1, true), lo = dv.getInt16(i + 3, true);
+i += 5;
+var f = new Float32Array(n * 3);
+for (var k = 0; k < n; k++) {
+if (k) { la += dv.getInt8(i); lo += dv.getInt8(i + 1); i += 2; }
+var v = vec(la / 4, lo / 4);
+f[k * 3] = v[0]; f[k * 3 + 1] = v[1]; f[k * 3 + 2] = v[2];
+}
+coast.push(f);
+}
+})();
+var dots = (function () {
+var bits = bytes(cfg.dots), step = cfg.step, rows = Math.round(180 / step), out = [], bi = 0;
+for (var r = 0; r < rows; r++) {
+var lat = 90 - (r + 0.5) * step, n = Math.max(1, Math.floor(360 * Math.cos(lat * D2R) / step + 0.5));
+for (var j = 0; j < n; j++, bi++) {
+if ((bits[bi >> 3] >> (7 - (bi & 7))) & 1) { var v = vec(lat, -180 + (j + 0.5) * 360 / n); out.push(v[0], v[1], v[2]); }
+}
+}
+return new Float32Array(out);
+})();
+var nDots = dots.length / 3, dX = new Float32Array(nDots), dY = new Float32Array(nDots), dZ = new Float32Array(nDots);
+var grid = [];
+(function () {
+var lon, lat, f, v;
+for (lon = -180; lon < 180; lon += 15) {
+f = [];
+for (lat = -84; lat <= 84; lat += 4) { v = vec(lat, lon); f.push(v[0], v[1], v[2]); }
+grid.push(new Float32Array(f));
+}
+for (lat = -75; lat <= 75; lat += 15) {
+f = [];
+for (lon = -180; lon <= 180; lon += 4) { v = vec(lat, lon); f.push(v[0], v[1], v[2]); }
+grid.push(new Float32Array(f));
+}
+})();
+var home = vec(cfg.home[0], cfg.home[1]);
+var N = 56;
+var arcs = [];
+(cfg.routes || []).forEach(function (r, idx) {
+var a = vec(r[0], r[1]);
+var d = Math.max(-1, Math.min(1, a[0] * home[0] + a[1] * home[1] + a[2] * home[2]));
+var om = Math.acos(d), so = Math.sin(om) || 1e-6;
+var lift = Math.min(0.3, 0.07 + 0.2 * om);
+var p = new Float32Array((N + 1) * 3);
+for (var k = 0; k <= N; k++) {
+var t = k / N, s0 = Math.sin((1 - t) * om) / so, s1 = Math.sin(t * om) / so, h = 1 + lift * Math.sin(Math.PI * t);
+p[k * 3] = (a[0] * s0 + home[0] * s1) * h;
+p[k * 3 + 1] = (a[1] * s0 + home[1] * s1) * h;
+p[k * 3 + 2] = (a[2] * s0 + home[2] * s1) * h;
+}
+arcs.push({ p: p, s: new Float32Array((N + 1) * 3), phase: (idx * 0.618034) % 1, speed: 0.8 + ((idx * 7) % 10) / 22, done: false });
+});
+var W = 2, H = 2, dpr = 1, cx = 1, cy = 1, R = 1;
+var C = cfg.center || [17, -52], SW = cfg.sway == null ? 19 : cfg.sway, PERIOD = cfg.period || 46;
+var lon0 = C[1], lat0 = C[0], off = 0, vel = 0, tilt = 0;
+var clock = 0, introT = reduce ? 9 : 0, last = 0, running = false, raf = 0, dragging = false, inView = false;
+var cl = 1, sl = 0, cp = 1, sp = 0;
+var ripples = [], side = -1;
+function size() {
+var r = canvas.getBoundingClientRect();
+if (!r.width || !r.height) return false;
+dpr = Math.min(2, window.devicePixelRatio || 1);
+W = Math.max(2, Math.round(r.width * dpr)); H = Math.max(2, Math.round(r.height * dpr));
+if (canvas.width !== W || canvas.height !== H) { canvas.width = W; canvas.height = H; }
+cx = W * (cfg.cx || 0.5); cy = H * (cfg.cy || 0.5); R = Math.min(W, H) * (cfg.r || 0.385);
+return true;
+}
+function trace(f, front, round) {
+var n = f.length / 3, pen = false, had = false, px = 0, py = 0;
+for (var i = 0; i < n; i++) {
+var x = f[i * 3], y = f[i * 3 + 1], z = f[i * 3 + 2];
+var x2 = x * cl - z * sl, z1 = z * cl + x * sl, y2 = y * cp - z1 * sp, z2 = y * sp + z1 * cp;
+if ((z2 > 0) === front) {
+var sx = cx + R * x2, sy = cy - R * y2;
+if (!pen) { ctx.moveTo(sx, sy); pen = true; had = false; }
+else if (round) {
+if (had) ctx.quadraticCurveTo(px, py, (px + sx) / 2, (py + sy) / 2); else ctx.lineTo((px + sx) / 2, (py + sy) / 2);
+had = true;
+} else ctx.lineTo(sx, sy);
+px = sx; py = sy;
+} else {
+if (pen && round && had) ctx.lineTo(px, py);
+pen = false;
+}
+}
+if (pen && round && had) ctx.lineTo(px, py);
+}
+function at(s, f) {
+var k = Math.max(0, Math.min(N - 1, Math.floor(f))), t = f - k;
+return [s[k * 3] + (s[k * 3 + 3] - s[k * 3]) * t, s[k * 3 + 1] + (s[k * 3 + 4] - s[k * 3 + 1]) * t, Math.min(s[k * 3 + 2], s[k * 3 + 5])];
+}
+function draw() {
+var a = lon0 * D2R, b = lat0 * D2R, u = dpr, g, i, k, x, y, z, x2, y2, z1, z2;
+cl = Math.cos(a); sl = Math.sin(a); cp = Math.cos(b); sp = Math.sin(b);
+var show = Math.min(1, introT / 1.3);
+ctx.clearRect(0, 0, W, H);
+ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+ctx.lineWidth = 0.7 * u;
+ctx.strokeStyle = 'rgba(231,201,135,' + (0.1 * show) + ')';
+ctx.beginPath(); ctx.moveTo(0, cy); ctx.lineTo(W, cy); ctx.moveTo(cx, 0); ctx.lineTo(cx, H); ctx.stroke();
+ctx.strokeStyle = 'rgba(231,201,135,' + (0.24 * show) + ')';
+ctx.beginPath(); ctx.arc(cx, cy, R * 1.17, 0, TAU);
+for (i = 0; i < 72; i++) {
+var ang = i * 5 * D2R, r0 = R * 1.17, r1 = R * (i % 6 ? 1.184 : 1.204);
+ctx.moveTo(cx + Math.cos(ang) * r0, cy + Math.sin(ang) * r0); ctx.lineTo(cx + Math.cos(ang) * r1, cy + Math.sin(ang) * r1);
+}
+ctx.stroke();
+ctx.save();
+ctx.setLineDash([3 * u, 5 * u]); ctx.lineDashOffset = -clock * 5 * u;
+ctx.beginPath(); ctx.arc(cx, cy, R * 1.275, 0, TAU); ctx.stroke();
+ctx.restore();
+g = ctx.createRadialGradient(cx, cy, R * 0.92, cx, cy, R * 1.3);
+g.addColorStop(0, 'rgba(231,201,135,' + (0.17 * show) + ')'); g.addColorStop(1, 'rgba(231,201,135,0)');
+ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R * 1.3, 0, TAU); ctx.fill();
+g = ctx.createRadialGradient(cx - R * 0.38, cy - R * 0.44, R * 0.04, cx, cy, R);
+g.addColorStop(0, 'rgba(62,51,33,.97)'); g.addColorStop(0.5, 'rgba(31,28,24,.97)'); g.addColorStop(1, 'rgba(15,14,13,.98)');
+ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R, 0, TAU); ctx.fill();
+ctx.lineWidth = 0.7 * u;
+ctx.strokeStyle = 'rgba(231,201,135,' + (0.055 * show) + ')';
+ctx.beginPath(); for (i = 0; i < grid.length; i++) trace(grid[i], false, false); ctx.stroke();
+ctx.strokeStyle = 'rgba(231,201,135,' + (0.21 * show) + ')';
+ctx.beginPath(); for (i = 0; i < grid.length; i++) trace(grid[i], true, false); ctx.stroke();
+for (i = 0; i < nDots; i++) {
+x = dots[i * 3]; y = dots[i * 3 + 1]; z = dots[i * 3 + 2];
+x2 = x * cl - z * sl; z1 = z * cl + x * sl; z2 = y * sp + z1 * cp;
+dZ[i] = z2;
+if (z2 > 0) { dX[i] = cx + R * x2; dY[i] = cy - R * (y * cp - z1 * sp); }
+}
+var lv = [[0.02, 0.36, 0.16, 1.0], [0.36, 0.72, 0.27, 1.2], [0.72, 2, 0.4, 1.4]];
+for (k = 0; k < 3; k++) {
+var sz = lv[k][3] * u, hs = sz / 2, lo = lv[k][0], hi = lv[k][1];
+ctx.fillStyle = 'rgba(231,201,135,' + (lv[k][2] * show) + ')';
+ctx.beginPath();
+for (i = 0; i < nDots; i++) { z = dZ[i]; if (z > lo && z <= hi) ctx.rect(dX[i] - hs, dY[i] - hs, sz, sz); }
+ctx.fill();
+}
+g = ctx.createLinearGradient(cx - R, cy - R, cx + R, cy + R);
+g.addColorStop(0, '#FFF3D1'); g.addColorStop(0.45, '#E7C987'); g.addColorStop(1, '#A9853F');
+ctx.beginPath(); for (i = 0; i < coast.length; i++) trace(coast[i], true, true);
+ctx.globalAlpha = 0.15 * show; ctx.strokeStyle = '#E7C987'; ctx.lineWidth = 3.6 * u; ctx.stroke();
+ctx.globalAlpha = 0.92 * show; ctx.strokeStyle = g; ctx.lineWidth = 1.05 * u; ctx.stroke();
+ctx.globalAlpha = 0.8 * show; ctx.lineWidth = 1.2 * u;
+ctx.beginPath(); ctx.arc(cx, cy, R, 0, TAU); ctx.stroke();
+ctx.globalAlpha = 1;
+for (i = 0; i < arcs.length; i++) {
+var p = arcs[i].p, s = arcs[i].s;
+for (k = 0; k <= N; k++) {
+x = p[k * 3]; y = p[k * 3 + 1]; z = p[k * 3 + 2];
+x2 = x * cl - z * sl; z1 = z * cl + x * sl; y2 = y * cp - z1 * sp; z2 = y * sp + z1 * cp;
+s[k * 3] = cx + R * x2; s[k * 3 + 1] = cy - R * y2;
+s[k * 3 + 2] = z2 > 0 ? 1 : (x2 * x2 + y2 * y2 > 1.0006 ? 0.5 : 0);
+}
+}
+ctx.save();
+ctx.setLineDash([3 * u, 5 * u]); ctx.lineWidth = 1 * u; ctx.strokeStyle = 'rgba(231,201,135,.62)';
+ctx.beginPath();
+for (i = 0; i < arcs.length; i++) {
+var grow = smooth((introT - 0.3 - i * 0.07) / 1.1), kmax = Math.floor(N * grow), pen = false;
+s = arcs[i].s;
+if (kmax < 1) continue;
+for (k = 0; k <= kmax; k++) {
+if (s[k * 3 + 2] > 0) { if (pen) ctx.lineTo(s[k * 3], s[k * 3 + 1]); else { ctx.moveTo(s[k * 3], s[k * 3 + 1]); pen = true; } }
+else pen = false;
+}
+}
+ctx.stroke();
+ctx.restore();
+if (!reduce && introT > 1.5) {
+for (i = 0; i < arcs.length; i++) {
+var A = arcs[i], cyc = (clock * 0.105 * A.speed + A.phase) % 1, raw = cyc / 0.68;
+var hp = smooth(raw), tp = smooth(raw - 0.3);
+if (raw >= 1 && !A.done) { A.done = true; ripples.push(clock); if (ripples.length > 8) ripples.shift(); }
+if (raw < 1) A.done = false;
+if (hp - tp < 0.004) continue;
+s = A.s;
+var k0 = tp * N, k1 = hp * N, q0 = at(s, k0), q1 = at(s, k1), ok = q0[2] > 0 && q1[2] > 0;
+ctx.beginPath(); ctx.moveTo(q0[0], q0[1]);
+for (k = Math.floor(k0) + 1; k <= Math.floor(k1); k++) { if (s[k * 3 + 2] <= 0) { ok = false; break; } ctx.lineTo(s[k * 3], s[k * 3 + 1]); }
+if (!ok) continue;
+ctx.lineTo(q1[0], q1[1]);
+g = ctx.createLinearGradient(q0[0], q0[1], q1[0], q1[1]);
+g.addColorStop(0, 'rgba(231,201,135,0)'); g.addColorStop(0.6, 'rgba(240,215,156,.75)'); g.addColorStop(1, 'rgba(255,243,209,1)');
+ctx.strokeStyle = g; ctx.lineWidth = 1.7 * u; ctx.stroke();
+if (hp < 0.995) {
+ctx.fillStyle = 'rgba(255,243,209,.2)'; ctx.beginPath(); ctx.arc(q1[0], q1[1], 5.5 * u, 0, TAU); ctx.fill();
+ctx.fillStyle = '#FFF3D1'; ctx.beginPath(); ctx.arc(q1[0], q1[1], 1.9 * u, 0, TAU); ctx.fill();
+}
+}
+}
+ctx.fillStyle = 'rgba(240,215,156,.95)';
+ctx.beginPath();
+for (i = 0; i < arcs.length; i++) {
+s = arcs[i].s;
+if (s[2] === 1 && introT > 0.3 + i * 0.07) { ctx.moveTo(s[0] + 1.9 * u, s[1]); ctx.arc(s[0], s[1], 1.9 * u, 0, TAU); }
+}
+ctx.fill();
+x = home[0]; y = home[1]; z = home[2];
+x2 = x * cl - z * sl; z1 = z * cl + x * sl; y2 = y * cp - z1 * sp; z2 = y * sp + z1 * cp;
+var hx = cx + R * x2, hy = cy - R * y2;
+if (z2 > 0.05) {
+g = ctx.createRadialGradient(hx, hy, 0, hx, hy, 34 * u);
+g.addColorStop(0, 'rgba(240,215,156,' + (0.36 * show) + ')'); g.addColorStop(0.55, 'rgba(231,201,135,' + (0.1 * show) + ')'); g.addColorStop(1, 'rgba(231,201,135,0)');
+ctx.fillStyle = g; ctx.beginPath(); ctx.arc(hx, hy, 34 * u, 0, TAU); ctx.fill();
+ctx.lineWidth = 1 * u;
+if (!reduce) {
+var br = (clock % 3.2) / 3.2;
+ctx.strokeStyle = 'rgba(240,215,156,' + (0.6 * (1 - br) * show) + ')';
+ctx.beginPath(); ctx.arc(hx, hy, (6 + 17 * br) * u, 0, TAU); ctx.stroke();
+for (i = 0; i < ripples.length; i++) {
+var age = (clock - ripples[i]) / 1.5;
+if (age < 0 || age > 1) continue;
+ctx.strokeStyle = 'rgba(255,243,209,' + (0.75 * (1 - age)) + ')';
+ctx.beginPath(); ctx.arc(hx, hy, (7 + 24 * age) * u, 0, TAU); ctx.stroke();
+}
+} else {
+ctx.strokeStyle = 'rgba(240,215,156,.6)';
+ctx.beginPath(); ctx.arc(hx, hy, 11 * u, 0, TAU); ctx.stroke();
+}
+ctx.fillStyle = '#151413'; ctx.strokeStyle = '#FFF3D1'; ctx.lineWidth = 1.2 * u;
+ctx.beginPath(); ctx.arc(hx, hy, 4.4 * u, 0, TAU); ctx.fill(); ctx.stroke();
+ctx.fillStyle = '#FFF3D1'; ctx.beginPath(); ctx.arc(hx, hy, 1.9 * u, 0, TAU); ctx.fill();
+ctx.strokeStyle = 'rgba(255,243,209,' + (0.85 * show) + ')'; ctx.lineWidth = 1 * u;
+ctx.beginPath(); ctx.moveTo(hx + side * 3.6 * u, hy + 5.2 * u); ctx.lineTo(hx + side * 14 * u, hy + 26 * u); ctx.stroke();
+}
+if (cfg.onHome) { var want = cfg.onHome(hx / u, hy / u, z2 > 0.12 && show > 0.6); if (want === 1 || want === -1) side = want; }
+}
+function pose() {
+lon0 = C[1] + (reduce ? 0 : SW * Math.sin(clock * TAU / PERIOD)) + off;
+lat0 = Math.max(-35, Math.min(60, C[0] + tilt));
+}
+function frame(now) {
+raf = 0;
+if (!running) return;
+var dt = Math.min(0.05, Math.max(0, (now - last) / 1000));
+last = now; clock += dt; introT += dt;
+if (!dragging) {
+off += vel * dt; vel *= Math.exp(-2.6 * dt);
+off *= Math.exp(-0.45 * dt); tilt *= Math.exp(-0.9 * dt);
+}
+pose(); draw();
+raf = requestAnimationFrame(frame);
+}
+function still() { if (size()) { pose(); draw(); } }
+function start() {
+if (running || reduce || !inView || document.hidden) return;
+if (!size()) return;
+running = true; last = performance.now(); raf = requestAnimationFrame(frame);
+}
+function stop() { running = false; if (raf) cancelAnimationFrame(raf); raf = 0; }
+if ('IntersectionObserver' in window) {
+new IntersectionObserver(function (es) {
+inView = es[es.length - 1].isIntersecting;
+if (reduce) { if (inView) still(); return; }
+if (inView) start(); else stop();
+}, { rootMargin: '80px 0px 80px 0px' }).observe(stage);
+} else { inView = true; if (reduce) still(); else start(); }
+document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
+var onSize = function () { if (running) size(); else still(); };
+if ('ResizeObserver' in window) new ResizeObserver(onSize).observe(canvas); else window.addEventListener('resize', onSize);
+if (!reduce && cfg.drag !== false && window.PointerEvent) {
+var lx = 0, ly = 0, lt = 0;
+canvas.addEventListener('pointerdown', function (e) {
+if (e.button) return;
+dragging = true; lx = e.clientX; ly = e.clientY; lt = e.timeStamp; vel = 0;
+canvas.classList.add('is-drag');
+try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
+});
+canvas.addEventListener('pointermove', function (e) {
+if (!dragging) return;
+var kdeg = 180 / Math.PI / Math.max(40, R / dpr), dx = e.clientX - lx, dy = e.clientY - ly, dtm = Math.max(0.008, (e.timeStamp - lt) / 1000);
+off -= dx * kdeg; vel = 0.6 * vel + 0.4 * (-dx * kdeg / dtm);
+if (e.pointerType === 'mouse') tilt = Math.max(-40, Math.min(40, tilt + dy * kdeg));
+lx = e.clientX; ly = e.clientY; lt = e.timeStamp;
+});
+var end = function () {
+if (!dragging) return;
+dragging = false; canvas.classList.remove('is-drag');
+vel = Math.max(-160, Math.min(160, vel));
+};
+canvas.addEventListener('pointerup', end);
+canvas.addEventListener('pointercancel', end);
+canvas.addEventListener('lostpointercapture', end);
+}
+return { redraw: still };
+}
+  try {
+    jawsGlobe(arch, {
+      coast: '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',
+      dots: 'AAAAAAAAAAAAAAAQAAAAOYAAAAAK/AAAAAAGfwAAgAAABf4EAAAAAABP8BAAEAAAAwh/gABA8AAAAAAP4AAIHwAAAAweD8AABA/6AAAAfRg/wAAEZ/8QADABl8D4ABgBf//+AD8cpDB/AAeAX////+P/+Dog+AAP4/v////+H///8MeAAD/f9/////2//7/4aPAYA7n///////gP///6ODgMAe////////+A///9wEBgAAPf////////8H//+/gYAgAAPvv//////+/AP3//+A4AAAAHn////////jAA8D//8BwAAAAHz///////+AgABwH//4H8AAACBj///////+AQAAQA///wfwAAAMLP///////+AYAAAAP///D+AAAAwo////////8AcAAAAB///9/4AAALCP////////8AYAAAAA//z+f/AAAD5////////f/8AgAAAAAf///f/AAABO///////////4EAAAAAB/////9AAAAJ///////////9AAAAAAAC//3/+DAAAAH///////////+gAAAAAAAP//z/44AAAA////////////8AAAAAAAAH//0/+BAAAAH////3///////yAAAAAAAAP//+P/gAAAAB//8nx///////8AAAAAAAAA///6/0AAAAAD/P4Hz///////+IAAAAAAAAP///f8AAAAAD+mfgHn///////4cAAAAAAAAH///9+AAAAAA/iz8Q8f//////8CAAAAAAAAAP////4AAAAAA/AP1//H//////vAQAAAAAAAAA/////AAAAAAB8AJn/+P//////DAQAAAAAAAAAP////wAAAAAAPgGG//x//////+OBgAAAAAAAAAP////gAAAAAADi5CP/+///////xhwAAAAAAAAAB////+AAAAAAAJ/gAB/////////DHgAAAAAAAAAAf///+AAAAAAAD/4AAP////////4BwAAAAAAAAAAAf///wAAAAAAAP/4AAf////////8DgAAAAAAAAAAAH///4AAAAAAAD//44D/////////4EAAAAAAAAAAAAF///4AAAAAAAD///f//////////+AAAAAAAAAAAAAAv/xDAAAAAAAAf//////P///////4AAAAAAAAAAAAAAH/gBAAAAAAAA/////7/n///////8AAAAAAAAAAAAAAC/4AIAAAAAAAH/////v/F///////wAAAAAAAAAAAAAAC/4AIAAAAAAAP/////z/hP//////4AAAAAAAAAAAAAAAT+AAAAAAAAAB//////f+IB//////IAAAAAAAAAAAAAAAn8AEAAAAAAAD//////P/+A/////+IAAAAAAAAAAAAAAAB+AAwAAAAAAB//////7//wH//v/+AAAAAAAAAAAAAAAAAH4OAwAAAAAAD//////z//AB/4f/IAAAAAAAAAAAQAAAAAD8OADAAAAAAB//////4//gA/4D/mAAAAAAAAAAAAAAAAAAP/gExAAAAAAP//////j/4AD/AP+ACAAAAAAAAAAAAAAAAAP+AAAAAAAAA///////j/AAH8Af+AGAAAAAAAAAAAAAAAAAAP4AAAAAAAAf//////x/AAD4AB/gCAAAAAAAAAAAAAAAAAAD+AAAAAAAAP///////fAAAfAAP8AQAAAAAAAAAAAAAAAAAADwAAAAAAAA///////9AAAB4AA/wAAAAAAAAAAAAAAAAAAAADAEAAAAAAB///////8AAAB4ABPwAAAAAAAAAAAAAAAAAAAABgfiAAAAAAf//////++AAA4AAjgAwAAAAAAAAAAAAAAAAAAAJO/wAAAAAH////////AAANAAAQAAAAAAAAAAAAAAAAAAAAABn//AAAAAA////////wAAAIABAAA4AAAAAAAAAAAAAAAAAAAA//8AAAAAB///////+AAABgAEAABAAAAAAAAAAAAAAAAAAAAB///AAAAAB/B/////4AAAAACOAGAAAAAAAAAAAAAAAAAAAAAD///AAAAAAAAf////wAAAAADMA8AAAAAAAAAAAAAAAAAAAAAH///AAAAAAAAf////AAAAAABsB4AAAAAAAAAAAAAAAAAAAAAP///gAAAAAAAf///+AAAAAAA0L4AAAAAAAAAAAAAAAAAAAAAf///gAAAAAAAf///8AAAAAAA8P55AAAAAAAAAAAAAAAAAAAAf///wAAAAAAA///v4AAAAAAAcP4QEAAAAAAAAAAAAAAAAAAA////+AAAAAAA///PwAAAAAAAPHzAMQAAAAAAAAAAAAAAAAAAf////4AAAAAAf///gAAAAAAAPDygm+AAAAAAAAAAAAAAAAAA/////8AAAAAAP///AAAAAAAAOABgD/BAAAAAAAAAAAAAAAAB/////+AAAAAAf//+AAAAAAAAAAAAA/sAAAAAAAAAAAAAAAAD/////8AAAAAA///4AAAAAAAAPgAAD+AAAAAAAAAAAAAAAAAH/////wAAAAAD///gAAAAAAAAHAAAeYAAAAAAAAAAAAAAAAA/////8AAAAAA///4AAAAAAAAAAiAADAAAAAAAAAAAAAAAAAP////+AAAAAAP//+AAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAD////+AAAAAAH///AAAAAAAAAAACgQAAAAAAAAAAAAAAAAAD////4AAAAAAf//+BAAAAAAAAAAPhgAAAAAAAAAAAAAAAAAP////AAAAAAD///wIAAAAAAAAAN8OAAAAAAAAAAAAAAAAAB////wAAAAAA///8OAAAAAAAAAP+HAAAAAAAAAAAAAAAAAAP///4AAAAAA///4eAAAAAAAAAf/3gAAAAAAAAAAAAAAAAAP///wAAAAAB///B8AAAAAAAAB//+AAABAAAAAAAAAAAAAA///+AAAAAAH//wPAAAAAAAAAf//wAAAAAAAAAAAAAAAAAf///AAAAAAD//wHgAAAAAAAD///8AEAAAAAAAAAAAAAAA///8AAAAAAH//gcAAAAAAAA////gAQAAAAAAAAAAAAAAH//8AAAAAAB//4PAAAAAAAA////8AAAAAAAAAAAAAAAAH//wAAAAAAB//wOAAAAAAAB////4AAAAAAAAAAAAAAAA//8AAAAAAAP/4AAAAAAAAAf////AAAAAAAAAAAAAAAAf/+AAAAAAAP/4AAAAAAAAAf///+AAAAAAAAAAAAAAAB//4AAAAAAA//AAAAAAAAAD////gAAAAAAAAAAAAAAA//4AAAAAAAf+AAAAAAAAAD////AAAAAAAAAAAAAAAD//AAAAAAAB/wAAAAAAAAA////wAAAAAAAAAAAAAAB//AAAAAAAA/gAAAAAAAAA/5//gAAAAAAAAAAAAAAP/4AAAAAAAH4AAAAAAAAAPwH/wAAAAAAAAAAAAAAP/wAAAAAAAEAAAAAAAAAA4AX/AAAAAAAAAAAAAAB/4AAAAAAAAAAAAAAAAAAAAD/AAAAAAAAAAAAAAH/wAAAAAAAAAAAAAAAAAAAAfwAAAAAAAAAAAAAD/wAAAAAAAAAAAAAAAAAAAAfAABgAAAAAAAAAAP4AAAAAAAAAAAAAAAAAAAAAAABgAAAAAAAAAAP4AAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAADwAAAAAAAAAAAAAAAAAAAAYABAAAAAAAAAAA+AAAAAAAAAAAAAAAAAAAAIADAAAAAAAAAAB8AAAAAAAAAAAAAAAAAAAAABgAAAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwgAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAACAAAAAAAAAAMAAAAAMAf+fgAAAAAABAAAAAf4///wAAAAAAoAAABv+///+AAAAAHgAH///////AAAAAeAB///////wAAB54A///3///wADz/gH//////gA//+A//////gD//8P/////gf//z/////f/////////////////////////////////////////8A=',
+      step: 1.25, home: [25.76, -80.19], routes: [[40.71,-74.01],[41.88,-87.63],[34.05,-118.24],[29.76,-95.37],[43.65,-79.38],[19.43,-99.13],[18.47,-66.11],[4.71,-74.07],[-23.55,-46.63],[-34.6,-58.38],[51.51,-0.13],[40.42,-3.7],[29.38,47.99],[24.71,46.68]], center: [20, -60], sway: 15, cy: 0.44, r: 0.39, reduce: reduce,
+      onHome: function (x, y, on) {
+        if (!tag) return 0;
+        tagW = tagW || tag.offsetWidth || 70;
+        var right = x - tagW - 14 < 10, yy = 'calc(' + y.toFixed(1) + 'px + 26px - 50%)';
+        tag.style.transform = right ? 'translate(' + (x + 14).toFixed(1) + 'px,' + yy + ')' : 'translate(calc(' + x.toFixed(1) + 'px - 100% - 14px),' + yy + ')';
+        tag.classList.toggle('is-r', right);
+        tag.classList.toggle('is-on', on);
+        return right ? 1 : -1;
+      }
+    });
+  } catch (e) {}
+})();
+</script>
