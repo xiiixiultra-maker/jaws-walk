@@ -284,7 +284,6 @@
     upgradeFooter();
     enhanceSubpageArch();
     initHairlineObservers();
-    initStudioCursor();
   }
 
   function watchDom() {
@@ -311,8 +310,8 @@
   }
 
   /* ------------------------------------------------------------------------
-     WOW Upgrades (Site-Wide): Subpage Arch Filigree, Scroll-Drawn Hairlines,
-     Contextual Studio Cursor & Silk-Inertia Desktop Scrolling
+     Site-wide extras: subpage arch filigree and scroll-drawn hairlines.
+     The browser's own cursor and scrolling are used everywhere.
      ------------------------------------------------------------------------ */
   function injectWowStyles() {
     if (document.getElementById('jh-wow-css')) return;
@@ -337,26 +336,9 @@
       '@media (min-width:1025px) and (max-width:1149px){\n' +
       '  #dm #flex-header nav.unifiednav .unifiednav__container > .unifiednav__item-wrap > a.unifiednav__item,#dm #flex-header nav.unifiednav .unifiednav__container > .unifiednav__item-wrap > a.unifiednav__item .nav-item-text{font-size:14px!important;}\n' +
       '}\n' +
-      '/* Contextual Champagne-Gold Studio Cursor (desktop fine pointer only) */\n' +
-      '@media (hover:hover) and (pointer:fine){\n' +
-      '  #jh-cursor{position:fixed;left:0;top:0;z-index:2147483500;pointer-events:none;opacity:0;\n' +
-      '    display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;padding:0;\n' +
-      '    border-radius:999px;border:1.25px solid rgba(226,194,125,.78);background:rgba(20,18,17,.08);\n' +
-      '    box-shadow:0 0 18px rgba(226,194,125,.14);transform:translate3d(-100px,-100px,0) translate(-50%,-50%);\n' +
-      '    transition:opacity .22s ease,width .26s cubic-bezier(.2,.7,.2,1),height .26s cubic-bezier(.2,.7,.2,1),padding .26s cubic-bezier(.2,.7,.2,1),background .26s ease,border-color .26s ease,box-shadow .26s ease;}\n' +
-      '  #jh-cursor.is-vis{opacity:1;}\n' +
-      '  #jh-cursor .jh-cur-lbl{font:500 10.5px/1 "Apfel Grotezk","Gill Sans MT",system-ui,sans-serif;letter-spacing:.14em;\n' +
-      '    text-transform:uppercase;color:#FFF6DE;white-space:nowrap;opacity:0;transform:scale(.85);\n' +
-      '    transition:opacity .18s ease,transform .22s cubic-bezier(.2,.7,.2,1);}\n' +
-      '  #jh-cursor.has-lbl{height:32px;padding:0 13px;border-color:rgba(240,215,156,.88);\n' +
-      '    background:rgba(24,22,20,.82);-webkit-backdrop-filter:blur(10px) saturate(150%);backdrop-filter:blur(10px) saturate(150%);\n' +
-      '    box-shadow:0 10px 28px rgba(0,0,0,.42),0 0 18px rgba(226,194,125,.24);}\n' +
-      '  #jh-cursor.has-lbl .jh-cur-lbl{opacity:1;transform:none;}\n' +
-      '}\n' +
       '@media (prefers-reduced-motion:reduce){\n' +
       '  #jaws-page#jaws-page .jp-dv-filigree .jp-dv-draw{stroke-dashoffset:0;transition:none;}\n' +
       '  #jaws-home#jaws-home.jh-js .jh-kicker.jh-r::before,#jaws-home#jaws-home.jh-js .jh-r .jh-kicker::before,#jaws-page#jaws-page.jp-js .jp-no::after{transform:none;transition:none;}\n' +
-      '  #jh-cursor{display:none!important;}\n' +
       '}';
     document.head.appendChild(st);
   }
@@ -398,157 +380,6 @@
     for (var j = 0; j < secs.length; j++) io.observe(secs[j]);
   }
 
-  function initStudioCursor() {
-    var mm = window.matchMedia;
-    if (!mm) return;
-    if (!mm('(hover: hover) and (pointer: fine)').matches) return;
-    if (mm('(prefers-reduced-motion: reduce)').matches) return;
-    if (!document.body || document.getElementById('jh-cursor')) return;
-
-    var cur = document.createElement('div');
-    cur.id = 'jh-cursor';
-    cur.setAttribute('aria-hidden', 'true');
-    cur.innerHTML = '<span class="jh-cur-lbl"></span>';
-    document.body.appendChild(cur);
-    var lbl = cur.querySelector('.jh-cur-lbl');
-
-    var tx = -120, ty = -120, cx = -120, cy = -120, active = false, raf = 0, currentLbl = '';
-    function setLabel(next) {
-      if (next === currentLbl) return;
-      currentLbl = next;
-      lbl.textContent = next;
-      cur.classList.toggle('has-lbl', !!next);
-    }
-    function detectLabel(target) {
-      if (!target || !target.closest) return '';
-      if (target.closest('input, textarea, select, iframe, [contenteditable="true"]')) return '__HIDE__';
-      var custom = target.closest('[data-cursor]');
-      if (custom) return custom.getAttribute('data-cursor') || '';
-      if (target.closest('.jh-craft-card, .jrr-cmp')) return 'Drag';
-      if (target.closest('.jrr-open')) return 'Zoom';
-      if (target.closest('.jh-star, .jh-go, .jh-dv-zone, .jh-dv-pill')) return 'Explore';
-      if (target.closest('a[href*="/booking"], .jh-btn:not(.ghost), .jp-btn')) return 'Book';
-      return '';
-    }
-    function step() {
-      cx += (tx - cx) * 0.24;
-      cy += (ty - cy) * 0.24;
-      cur.style.transform = 'translate3d(' + cx.toFixed(1) + 'px,' + cy.toFixed(1) + 'px,0) translate(-50%,-50%)';
-      if (active && (Math.abs(tx - cx) > 0.35 || Math.abs(ty - cy) > 0.35)) {
-        raf = window.requestAnimationFrame(step);
-      } else {
-        raf = 0;
-      }
-    }
-    document.addEventListener('pointermove', function (e) {
-      if (e.pointerType && e.pointerType !== 'mouse') return;
-      tx = e.clientX;
-      ty = e.clientY;
-      var next = detectLabel(e.target);
-      if (next === '__HIDE__') {
-        active = false;
-        cur.classList.remove('is-vis');
-        setLabel('');
-        return;
-      }
-      if (!active) {
-        cx = tx;
-        cy = ty;
-        active = true;
-      }
-      cur.classList.add('is-vis');
-      setLabel(next);
-      if (!raf) raf = window.requestAnimationFrame(step);
-    }, { passive: true });
-    document.addEventListener('mouseleave', function () {
-      active = false;
-      cur.classList.remove('is-vis');
-      setLabel('');
-    });
-    window.addEventListener('touchstart', function () {
-      active = false;
-      cur.classList.remove('is-vis');
-      setLabel('');
-    }, { passive: true });
-  }
-
-  function initSilkInertiaScroll() {
-    var mm = window.matchMedia;
-    if (!mm) return;
-    if (!mm('(hover: hover) and (pointer: fine)').matches) return;
-    if (mm('(prefers-reduced-motion: reduce)').matches) return;
-
-    var curY = window.scrollY || window.pageYOffset || 0;
-    var tgtY = curY;
-    var raf = 0;
-    var wheelActive = false;
-
-    function maxScrollY() {
-      return Math.max(0, document.documentElement.scrollHeight - (window.innerHeight || document.documentElement.clientHeight || 0));
-    }
-    function hasScrollableParent(el) {
-      while (el && el !== document.body && el !== document.documentElement) {
-        if (el.tagName === 'DIALOG' && el.hasAttribute('open')) return true;
-        var s = window.getComputedStyle(el);
-        if (/(auto|scroll)/.test(s.overflowY) && el.scrollHeight > el.clientHeight + 2) return true;
-        el = el.parentElement;
-      }
-      return false;
-    }
-    function tick() {
-      if (!wheelActive) { raf = 0; return; }
-      var d = tgtY - curY;
-      if (Math.abs(d) < 0.6) {
-        curY = tgtY;
-        window.scrollTo(0, Math.round(curY));
-        wheelActive = false;
-        raf = 0;
-        return;
-      }
-      curY += d * 0.14;
-      window.scrollTo(0, curY);
-      raf = window.requestAnimationFrame(tick);
-    }
-
-    window.addEventListener('wheel', function (e) {
-      if (e.defaultPrevented || e.ctrlKey || e.metaKey) return;
-      if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
-      var rootEl = document.documentElement;
-      if (rootEl.classList.contains('jrr-lock') || rootEl.classList.contains('jh-player-open')) return;
-      if (e.target && e.target.closest && e.target.closest('dialog[open], .jrr-lb[open], #hamburger-drawer, select, textarea, [data-no-inertia]')) return;
-      if (hasScrollableParent(e.target)) return;
-
-      var delta = e.deltaY;
-      if (e.deltaMode === 1) delta *= 32;
-      else if (e.deltaMode === 2) delta *= (window.innerHeight || 800);
-
-      if (!wheelActive) {
-        curY = window.scrollY || window.pageYOffset || 0;
-        tgtY = curY;
-      }
-      tgtY = Math.min(maxScrollY(), Math.max(0, tgtY + delta * 0.95));
-      e.preventDefault();
-      wheelActive = true;
-      if (!raf) raf = window.requestAnimationFrame(tick);
-    }, { passive: false });
-
-    function cancelInertia() {
-      if (!wheelActive) return;
-      wheelActive = false;
-      curY = tgtY = window.scrollY || window.pageYOffset || 0;
-    }
-    window.addEventListener('scroll', function () {
-      if (!wheelActive) {
-        curY = tgtY = window.scrollY || window.pageYOffset || 0;
-      }
-    }, { passive: true });
-    window.addEventListener('pointerdown', cancelInertia, { passive: true });
-    window.addEventListener('keydown', function (e) {
-      if (/^(ArrowUp|ArrowDown|PageUp|PageDown|Home|End| )$/.test(e.key)) cancelInertia();
-    }, { passive: true });
-    window.addEventListener('hashchange', cancelInertia);
-  }
-
   function bindEvents() {
     window.addEventListener('scroll', requestScrollUpdate, { passive: true });
     window.addEventListener('resize', requestScrollUpdate, { passive: true });
@@ -564,7 +395,6 @@
   }
 
   bindEvents();
-  initSilkInertiaScroll();
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', function () {
       runEnhancements();
